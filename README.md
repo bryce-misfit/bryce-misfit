@@ -1,24 +1,37 @@
 ## Hi, I'm Bryce
 
-I'm a Salesforce admin and developer in the medical device industry. I keep a Salesforce org clean, connected, and useful for the sales and clinical teams who live in it every day.
+I tend the quiet machinery behind the people who do the real work.
 
-### What I work on
+By day I keep a Salesforce org honest: merging the doubles,
+mending the broken threads between systems,
+teaching data from one world to speak plainly in another.
+In the medical device trade, the records are people,
+so I try to treat them that way.
 
-- **Salesforce**: admin, Flows, data quality, duplicate cleanup, territory and account assignment, Knowledge articles, and support case work.
-- **MuleSoft**: Anypoint integrations that sync ERP data into Salesforce, with sandbox-first testing before anything reaches production.
-- **AI-assisted admin**: using Claude Code to review support cases, draft requirements and user stories, write PRDs, and generate metadata, with a human approving every change to production.
-- **Second brain**: a plain Markdown knowledge system, kept in Git, that AI assistants and I read and edit together.
+### What I build
 
-### How I like to work
+- **Salesforce**, a garden I weed every day: Flows, clean data, territories that make sense, Knowledge that answers before anyone asks.
+- **MuleSoft**, the bridges: integrations carrying the day's truth from one system to the next, always crossed first in a sandbox.
+- **AI as a second pair of hands**: Claude Code reads the cases, drafts the stories, sketches the plans. I decide what goes live.
+- **A second brain**: plain Markdown in Git, a notebook that remembers for me and that my assistants and I write in together.
 
-Requirements before code. Test in a sandbox before production. Write it down so the next person (or the next AI session) doesn't have to ask twice.
+### What I believe
 
-### Tools
+Write the why before the how.
+Break it in the sandbox so it never breaks in the world.
+Leave notes for whoever comes next, human or otherwise.
 
-Salesforce · Flow · Apex · SOQL · MuleSoft Anypoint · DataWeave · Power BI · Git · VS Code · Claude Code
+### Off the clock
+
+I write poems and lyrics, and I'm still learning that the best line
+is usually the one I almost crossed out.
+
+---
+
+<sub>Salesforce · Flow · SOQL · MuleSoft Anypoint · Power BI · Git · VS Code · Claude Code</sub>
 
 <!--
-Most of my repos are private work. Optional line to add later:
+Optional line to add later:
 ### Side project
 FeckGuru: a print-on-demand clothing brand I'm building on Shopify.
 -->
